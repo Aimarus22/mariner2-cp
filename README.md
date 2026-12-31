@@ -1,5 +1,7 @@
 # Viaje a Venus en 8 bits — Elegía en 4 cantos de lógica discreta
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25843805.svg)](https://doi.org/10.5281/zenodo.25843805)
+
 * **Autor:** Aimar Rollán-González
 * **GitHub:** https://github.com/Aimarus22
 * **Disponibilidad:** https://github.com/Aimarus22/mariner2-cp
