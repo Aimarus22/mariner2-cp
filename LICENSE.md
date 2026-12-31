@@ -1,52 +1,31 @@
-# Licencias — Viaje a Venus en 8 bits (`mariner2-cp`)
+# Licencia — Viaje a Venus en 8 bits (`mariner2-cp`)
 
 **Copyright (c) 2026 Aimar Rollán-González**
 
-Este repositorio es una obra híbrida de ingeniería y literatura (*Code Poetry*) y se distribuye bajo tres licencias diferenciadas según la naturaleza de cada componente:
+La totalidad de este repositorio —incluyendo el texto en lenguaje ensamblador (`mariner2_CP.asm`), el *Codebook* técnico del PIC16F84A, la elegía en cuatro cantos, el haiku codificado en EEPROM (`ORG 0x2100`: *«Primer planeta / visitado a lo lejos; / pato salvaje.»*) y el archivo `README.md`— constituye una obra unitaria e indivisible de arte conceptual y *Code Poetry*. No se distribuye como software utilitario ni incluye binarios ejecutables.
 
-1. **Código fuente ejecutable (`mariner2_CP.asm` — instrucciones y lógica de programa):** Licencia **MIT**.
-2. **Documentación técnica (`README.md` y el *Codebook* de hardware del PIC16F84A):** Licencia **Creative Commons Atribución 4.0 Internacional (`CC BY 4.0`)**.
-3. **Obra literaria (poemas elegíacos en comentarios y haiku codificado en EEPROM `ORG 0x2100`):** Licencia **Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (`CC BY-NC-ND 4.0`)**.
+Toda la obra se publica bajo licencia **Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (`CC BY-NC-ND 4.0`)**.
 
 ---
 
-## 1. Licencia MIT (Código ejecutable)
+## Términos de la licencia (`CC BY-NC-ND 4.0`)
 
-Aplicable exclusivamente a las instrucciones, directivas y lógica funcional en ensamblador contenidas en `mariner2_CP.asm`.
+**Usted es libre de:**
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-
----
-
-## 2. Creative Commons Atribución 4.0 Internacional (`CC BY 4.0`)
-
-Aplicable al archivo `README.md` y a las tablas, diagramas ASCII y explicaciones técnicas del *Codebook* de silicio (`DS35007A`).
-
-Usted es libre de:
-* **Compartir** — copiar y redistribuir el material en cualquier medio o formato para cualquier propósito, incluso comercialmente.
-* **Adaptar** — remezclar, transformar y construir a partir del material para cualquier propósito, incluso comercialmente.
-
-Bajo los siguientes términos:
-* **Atribución** — Debe dar crédito de manera adecuada (Aimar Rollán-González), brindar un enlace a la licencia e indicar si se han realizado cambios.
-
-Texto legal completo: <https://creativecommons.org/licenses/by/4.0/legalcode.es>
-
----
-
-## 3. Creative Commons Atribución-NoComercial-SinDerivadas 4.0 Internacional (`CC BY-NC-ND 4.0`)
-
-Aplicable a los versos de la elegía introductoria, a la prosa poética de los cantos y al haiku grabado en la memoria EEPROM (`ORG 0x2100`: *«Primer planeta / visitado a lo lejos; / pato salvaje.»*).
-
-Usted es libre de:
 * **Compartir** — copiar y redistribuir el material en cualquier medio o formato.
 
-Bajo los siguientes términos:
+**Bajo los siguientes términos:**
+
 * **Atribución** — Debe dar crédito de manera adecuada (Aimar Rollán-González), brindar un enlace a la licencia e indicar si se han realizado cambios.
 * **NoComercial** — No puede hacer uso del material con propósitos comerciales.
 * **SinDerivadas** — Si remezcla, transforma o crea a partir del material, no podrá difundir el material modificado.
 
 Texto legal completo: <https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.es>
+
+---
+
+## Exención de garantías y limitación de responsabilidad
+
+De conformidad con la Sección 5 de la licencia Creative Commons 4.0, esta obra se ofrece exclusivamente como pieza de arte conceptual y literatura electrónica, **«tal cual» (*as-is*) y «según disponibilidad»**, sin garantía de ningún tipo —ni expresa ni implícita— respecto a su funcionamiento, exactitud o idoneidad para un propósito concreto.
+
+El autor no asume responsabilidad alguna por daños directos, indirectos, incidentales o derivados del uso de este material. Cualquier ensamblado, grabación en silicio, simulación o montaje electrónico realizado a partir de este texto corre bajo la exclusiva cuenta y riesgo de quien lo ejecute.
