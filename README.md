@@ -1,6 +1,6 @@
 # Viaje a Venus en 8 bits — Elegía en 4 cantos de lógica discreta
 
-* **Autor:** Aimar Rollán-González | Transmedia Artist
+* **Autor:** Aimar Rollán-González
 * **GitHub:** https://github.com/Aimarus22
 * **Disponibilidad:** https://github.com/Aimarus22/mariner2-cp
 * **Fecha:** Dic 2026
