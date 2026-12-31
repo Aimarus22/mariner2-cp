@@ -1,13 +1,14 @@
 ; ****************************************************************************
 ; VIAJE A VENUS EN 8 BITS. ELEGÍA EN 4 CANTOS DE LÓGICA DISCRETA - MARINER 2 (VENUS, 1962)
 ; Autor conceptual y poemas: Aimar Rollán-González
-; Picado de código y comentarios: LLM bajo dirección humana (Human in the loop)
-; Abstract: Ejercicio poético de nostalgia por la Mariner 2 y reconstrucción aproximada
-; en microcontrolador de 8 bits del viaje y su logica discreta. Ejercicio pedagógico,
+; Picado de código y comentarios: IA generativa (Gemini) bajo dirección humana (Human in the loop)
+; Abstract: Obra de arte conceptual y Code Poetry por la Mariner 2: reconstrucción
+; en microcontrolador de 8 bits del viaje y su lógica discreta. Ejercicio pedagógico,
 ; también elegíaco por el PIC16F84A y el lenguaje ensamblador.
-; Keywords: Code Poetry, executable oddities, PIC16F84A, Assembly, NASA, Venus
+; Keywords: Code Poetry, Conceptual Art, executable oddities, PIC16F84A, Assembly, NASA, Venus
 ; Repo: https://github.com/Aimarus22/mariner2-cp
-; Licencia: MIT
+; Licencia: CC-BY-NC-ND 4.0 (ver LICENSE.md)
+; Aviso: Obra de arte conceptual ofrecida "tal cual" (as-is), sin garantías técnicas.
 ; ****************************************************************************
 ;
 ; ============================================================================
@@ -101,7 +102,7 @@
 ; En cuanto nuestra tecnología fue suficiente,
 ; fuimos a visitar su hogar.
 ; Venus lo llamaban algunos.
-; Así lo llamamos de forma popular
+; Así lo llamamos de forma popular.
 ;
 ; Odisea magna, sin duda,
 ; hasta tal planeta viajar
@@ -121,7 +122,7 @@
 ;
 ; Pero nadie se piense que es fácil
 ; enviar algo allende la atmósfera
-; ni aún con tecnología puntera.
+; ni aun con tecnología puntera.
 ;
 ; Lógica discreta sigue siendo el asunto...
 ; Unos y ceros bien ensamblados.
@@ -131,7 +132,7 @@
 ; cual huevo de Colón en apresto
 ; y con pecación de presentismo.
 ;
-; Pero, la poesía supera al código,
+; Pero la poesía supera al código,
 ; en lo literal y en lo figurado.
 ; Nada supera la experiencia analógica 
 ; que vivió la sonda Mariner 2
