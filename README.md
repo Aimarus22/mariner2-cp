@@ -35,13 +35,13 @@ gpasm -p 16f84a mariner2_CP.asm
 
 ---
 
-## Autoría y declaración de uso de IA (CRediT)
+## CRediT (Contributor Roles Taxonomy)
 
-* **Aimar Rollán-González:** Idea original, arquitectura conceptual, dirección artística, poemas, haiku final, revisión tipográfica y financiación (tarifa de datos y suscripción a Gemini Pro).
-* **IA generativa (LLM — Gemini):** Redacción y picado del ensamblador, auditoría técnica sobre el datasheet `DS35007A` y comentarios de ingeniería bajo dirección humana (*Human in the loop*).
+* **Aimar Rollán-González:** Idea original, arquitectura conceptual, dirección artística, financiación (pago de tarifa de datos y suscripción a Gemini Pro), validación, revisión tipográfica, poemas y haiku final.
 
-## Agradecimientos
+## Agradecimientos y declaración de uso de IA
 
+* A una LLM (Gemini): por la asistencia en el picado del ensamblador, la auditoría sobre el datasheet `DS35007A` y los comentarios técnicos bajo dirección humana (*Human in the loop*).
 * Al lenguaje ensamblador de Microchip (35 instrucciones) y al PIC16F84A: por seguir siendo el aula más honesta para entender cómo piensa el silicio.
 * A los ingenieros del JPL de 1962: por cruzar el espacio interplanetario con transistores discretos, ferrita y 3 vatios de radio.
 * A mi profe de Electrónica Digital: recuerdo que era un apasionado del PIC16F84A, que ya estaba anticuado en esa época (2012), y que me regaló unos cuantos y un grabador (PicKit) para cacharrear un poco. Él también me enseñó a hacer los primeros pinitos en ensamblador (lo típico: crear parpadeos, el proyecto de un semáforo y alguna otra cosa); ha sido refrescante y pedagógico retomar ese lenguaje de tan bajo nivel y verlo volar en las manos de Gemini.
