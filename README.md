@@ -31,3 +31,29 @@ Este repositorio no distribuye binarios ejecutables ni software de uso práctico
 
 ```bash
 gpasm -p 16f84a mariner2_CP.asm
+```
+
+---
+
+## Autoría y declaración de uso de IA (CRediT)
+
+* **Aimar Rollán-González:** Idea original, arquitectura conceptual, dirección artística, poemas, haiku final, revisión tipográfica y financiación (tarifa de datos y suscripción a Gemini Pro).
+* **IA generativa (LLM — Gemini):** Redacción y picado del ensamblador, auditoría técnica sobre el datasheet `DS35007A` y comentarios de ingeniería bajo dirección humana (*Human in the loop*).
+
+## Agradecimientos
+
+* Al lenguaje ensamblador de Microchip (35 instrucciones) y al PIC16F84A: por seguir siendo el aula más honesta para entender cómo piensa el silicio.
+* A los ingenieros del JPL de 1962: por cruzar el espacio interplanetario con transistores discretos, ferrita y 3 vatios de radio.
+* A mi profe de Electrónica Digital: recuerdo que era un apasionado del PIC16F84A, que ya estaba anticuado en esa época (2012), y que me regaló unos cuantos y un grabador (PicKit) para cacharrear un poco. Él también me enseñó a hacer los primeros pinitos en ensamblador (lo típico: crear parpadeos, el proyecto de un semáforo y alguna otra cosa); ha sido refrescante y pedagógico retomar ese lenguaje de tan bajo nivel y verlo volar en las manos de Gemini.
+
+## Licencia y exención de responsabilidad
+
+La totalidad de este repositorio (`mariner2_CP.asm`, `README.md`, *codebook*, elegía y haiku en `ORG 0x2100`) constituye una obra unitaria de arte conceptual bajo licencia **[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es)** (ver `LICENSE.md`).
+
+**Aviso:** Esta obra se publica exclusivamente como pieza de arte conceptual y *Code Poetry*, «tal cual» (*as-is*), sin garantía de funcionamiento ni idoneidad técnica. Cualquier ensamblado, grabación en silicio o montaje electrónico realizado a partir de este texto corre bajo la exclusiva responsabilidad de quien lo ejecute.
+
+## Haiku: Placa de silicio (EEPROM `0x2101`)
+
+> Primer planeta  
+> visitado a lo lejos;  
+> pato salvaje.
